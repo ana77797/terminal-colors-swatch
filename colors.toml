@@ -1,0 +1,35 @@
+# Palette used by the swatch renderer and the optional bash helpers.
+[meta]
+name = "slate-mint"
+description = "Muted slate surfaces with mint and blue accents."
+variant = "dark"
+
+[ui]
+foreground = "#d8dee9"
+background = "#1f2430"
+cursor = "#9fe6c3"
+selection = "#33415c"
+
+[ansi]
+black = "#232833"
+red = "#e06c75"
+green = "#9fe6c3"
+yellow = "#e5c07b"
+blue = "#7aa2f7"
+magenta = "#c099ff"
+cyan = "#7dd3c7"
+white = "#d8dee9"
+bright_black = "#4b5263"
+bright_red = "#ef7f88"
+bright_green = "#b8f2d8"
+bright_yellow = "#f0d49b"
+bright_blue = "#94b8ff"
+bright_magenta = "#d4b0ff"
+bright_cyan = "#9ae6dc"
+bright_white = "#f3f6fb"
+
+[accents]
+warm = "#e5c07b"
+cool = "#7aa2f7"
+mint = "#9fe6c3"
+alert = "#e06c75"
