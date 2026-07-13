@@ -7,3 +7,9 @@ Run the swatch renderer:
 ```sh
 ./bin/swatch.sh
 ```
+
+The optional `snippets/bashrc-colors.bash` file loads the helpers in an interactive shell. Edit `colors.toml` and run the checks after changing values:
+
+```sh
+python3 -m unittest discover -s tests
+```
